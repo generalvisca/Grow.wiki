@@ -1,0 +1,1 @@
+https://github.com/generalvisca/MagiskOnWSA/suites/4377353328/artifacts/115220626
